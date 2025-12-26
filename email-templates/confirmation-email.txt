@@ -1,0 +1,36 @@
+KYROS ERP - Confirma tu cuenta
+================================
+
+¡Bienvenido a Kyros ERP!
+
+Gracias por registrarte en Kyros. Estamos emocionados de tenerte con nosotros.
+
+Para comenzar a utilizar todas las funcionalidades de nuestro sistema de gestión empresarial, necesitas confirmar tu dirección de correo electrónico.
+
+Haz clic en el siguiente enlace para confirmar tu cuenta:
+
+{{ .ConfirmationURL }}
+
+IMPORTANTE: Este enlace expirará en 24 horas por razones de seguridad.
+
+Si no solicitaste esta cuenta, puedes ignorar este correo de forma segura.
+
+Una vez confirmada tu cuenta, tendrás acceso completo a:
+
+• Gestión de inventario y productos
+• Control de ventas y facturación
+• Administración de clientes y proveedores
+• Reportes financieros en tiempo real
+• Y mucho más...
+
+---
+
+¿Necesitas ayuda?
+Contáctanos en soporte@kyros.com
+
+Kyros ERP - Sistema de Gestión Empresarial
+© 2025 Kyros ERP. Todos los derechos reservados.
+
+Términos de Servicio: https://kyros.com/terms
+Política de Privacidad: https://kyros.com/privacy
+Centro de Ayuda: https://kyros.com/help
